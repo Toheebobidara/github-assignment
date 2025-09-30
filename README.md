@@ -30,7 +30,7 @@ Last Name | First Name | husky id   | github id | avatar
    |   | hilgembergmerlin.j        |   |     
 Caroline   | Leduc  | leduc.c        | [biker42](https://github.com/biker42)   | ![biker42](https://github.com/biker42.png?size=40)     
    |   | lekia.p        |   |     
-   | Obidara  | Toheeb       | obidara.t  |     
+   | Obidara  | Toheeb       | obidara.t  |obidaratoheeb (https://github.com/Toheebobidara)     
    |   | ou.p        |   |     
    |   | qu.zhiyu        |   |     
 Preston-Werner    | Tom       | preston-werner.t | [mojombo](https://github.com/mojombo) | ![mojombo](https://github.com/mojombo.png?size=40) 
